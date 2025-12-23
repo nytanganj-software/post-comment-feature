@@ -1,0 +1,91 @@
+*{
+    background-color: aquamarine;
+}
+h1,h2{
+    text-shadow: 5px 5px 10px black ;
+}
+.head-container{
+    text-align: center;
+    font-size: 40px;
+    
+}
+#input-field{
+    padding: 10px 5px;
+    border: 5px solid teal;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 5px;
+    width: 300px;
+    font-size: 20px;
+
+}
+#input-field:focus{
+    outline: none;
+}
+#login-button{
+    border: none;
+    background-color: tomato;
+    padding: 10px 30px;
+    color: white;
+    font-size: 20px;
+    border-radius: 5px;
+     box-shadow: 5px 5px 15px 5px black;
+     margin-top: 5px;
+     transition: .2s;
+}
+#login-button:hover{
+    background-color: rgba(255, 99, 71, 0.828);
+     box-shadow: 5px 5px 15px 5px ;
+     cursor: pointer;
+}
+#commets-container{
+    margin-top: 50px;
+}
+.comment{
+    border: 3px solid tomato;
+    padding: 20px;
+    background-color: rgba(0, 128, 128, 0.724);
+    color: white;
+    border-radius: 10px;
+     box-shadow: 5px 5px 15px 5px tomato;
+     margin: 20px;
+    font-size: 20px;
+}
+.comment-area{
+    text-align: center;
+}
+#comment-section{
+    border: 4px solid teal;
+    font-size: 20px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px 5px ;
+    margin-top: 20px;
+    padding: 10px;
+}
+
+#comment-section:focus{
+    outline: none;
+}
+#comment-button{
+    border: none;
+    font-size: 18px;
+    background-color: rgba(0, 0, 0, 0.451);
+    padding: 10px 30px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px 5px ;
+    margin-bottom: 50px;
+    margin-top: 20px;
+    
+}
+#comment-button:hover{
+    background-color: gray;
+    cursor: pointer;
+    color: white;
+    font-size: bold;
+    transition: .3s;
+}
+#second-heading{
+    text-align: center;
+    font-size: 60px;
+}
+
+
