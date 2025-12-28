@@ -1,6 +1,27 @@
-*{
-    background-color: aquamarine;
-}
+ *{
+    margin: 0;
+    padding: 0;
+
+ }
+ html,body{
+    height: 100%;
+ }
+
+ #heading-name{
+    color: white;
+    font-size: 50px;
+    margin-bottom: 20px;
+ }
+ .head-container{
+
+     background : linear-gradient(to bottom,aquamarine,purple);
+     
+     width: 500px;
+     height: 100%;
+     margin: 0 auto;
+     overflow-y: hidden;
+     
+ }
 h1,h2{
     text-shadow: 5px 5px 10px black ;
 }
@@ -8,6 +29,25 @@ h1,h2{
     text-align: center;
     font-size: 40px;
     
+}
+.head-container input{
+    padding: 10px 40px;
+    width: 50%;
+    font-size: 20px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 3px solid purple;
+    
+}
+.head-container  .user-icon{
+    margin-top: 100px;
+}
+.head-container input::placeholder{
+    color: rgba(255, 255, 255, 0.617);
+    font-size: 20px;
+}
+.head-container input:focus{
+    outline: 0;
 }
 #input-field{
     padding: 10px 5px;
@@ -18,18 +58,22 @@ h1,h2{
     font-size: 20px;
 
 }
+#user-name{
+    padding: 10px;
+    width: 62%;
+}
 #input-field:focus{
     outline: none;
 }
 #login-button{
     border: none;
-    background-color: tomato;
+    background: linear-gradient(to left,aquamarine,purple);
     padding: 10px 30px;
     color: white;
     font-size: 20px;
     border-radius: 5px;
      box-shadow: 5px 5px 15px 5px black;
-     margin-top: 5px;
+     margin-top: 50px;
      transition: .2s;
 }
 #login-button:hover{
@@ -40,52 +84,25 @@ h1,h2{
 #commets-container{
     margin-top: 50px;
 }
-.comment{
-    border: 3px solid tomato;
-    padding: 20px;
-    background-color: rgba(0, 128, 128, 0.724);
-    color: white;
-    border-radius: 10px;
-     box-shadow: 5px 5px 15px 5px tomato;
-     margin: 20px;
-    font-size: 20px;
-}
-.comment-area{
-    text-align: center;
-}
-#comment-section{
-    border: 4px solid teal;
-    font-size: 20px;
-    border-radius: 10px;
-    box-shadow: 5px 5px 15px 5px ;
-    margin-top: 20px;
-    padding: 10px;
-}
 
-#comment-section:focus{
-    outline: none;
-}
-#comment-button{
-    border: none;
-    font-size: 18px;
-    background-color: rgba(0, 0, 0, 0.451);
-    padding: 10px 30px;
-    border-radius: 10px;
-    box-shadow: 5px 5px 15px 5px ;
-    margin-bottom: 50px;
-    margin-top: 20px;
-    
-}
-#comment-button:hover{
-    background-color: gray;
-    cursor: pointer;
-    color: white;
-    font-size: bold;
-    transition: .3s;
-}
-#second-heading{
+
+/* #second-heading{
     text-align: center;
     font-size: 60px;
+} */
+.input-fields{
+    position: relative;
 }
+.input-fields .email{
+    position: absolute;
+    top: 20px;
+    /* color:  white; */
+}
+.input-fields .password{
+    position: absolute;
+    top: 70px;
+    /* color:  white; */
+}
+
 
 

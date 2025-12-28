@@ -1,17 +1,4 @@
-let inputName;
-
-document.getElementById("login-button").addEventListener("click",()=>{
-    const inputValue = document.getElementById("input-field")
-    inputName = inputValue.value
-
-    if(inputName){
-        let headingName = document.getElementById("haeding-name")
-        headingName.innerText = inputName
-        inputValue.value = ""
-    }
-    
-
-})
+console.log("comment page js")
 
 document.getElementById("comment-button").addEventListener("click",()=>{
     const commentSection = document.getElementById("comment-section")
@@ -31,12 +18,3 @@ document.getElementById("comment-button").addEventListener("click",()=>{
     // console.log(newComment)
     // console.log(commentContainer )
 })
-
-
-
-
-
-
-
-
-
