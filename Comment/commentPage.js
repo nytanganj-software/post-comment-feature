@@ -1,20 +1,78 @@
 console.log("comment page js")
 
-document.getElementById("comment-button").addEventListener("click",()=>{
-    const commentSection = document.getElementById("comment-section")
-    let commentText = commentSection.value
+//applying dark mood here
+// let dark = document.getElementById("darkMood")
+// dark.addEventListener("click", () => {
 
-    if(commentText){
-        let newComment = document.createElement("p")
-    newComment.classList.add("comment")
-    newComment.innerText = commentText
+//     document.getElementById("body").classList.toggle("dark-mood")
+// })
+let pickName = localStorage.getItem("userName")
+let userName = document.getElementById("user-name")
 
-    const commentContainer = document.getElementById("commets-container")
-    commentContainer.appendChild(newComment)
+document.addEventListener("DOMContentLoaded", () => {
 
-    commentSection.value = ""
-    }
+    userName.innerText = pickName
 
-    // console.log(newComment)
-    // console.log(commentContainer )
 })
+
+document.getElementById("post").placeholder = `what's on your mind? ${pickName}`
+
+
+let post = document.getElementById("post")
+post.addEventListener("click",()=>{
+    document.getElementById("popup").style.display = "flex"
+})
+
+document.getElementById("close").addEventListener("click",()=>{
+    document.getElementById("popup").style.display = "none"
+})
+
+
+
+let postButton = document.getElementById("post-button")
+let postText = document.getElementById("post-text")
+
+if(!postText.value){
+    postButton.classList.add("errorHover")
+}
+    
+
+postText.addEventListener("keyup",(event)=>{
+    let postWriting = event.target.value
+
+    if(postWriting){
+        postButton.removeAttribute("disabled")
+        postButton.classList.remove("errorHover")
+
+        postButton.addEventListener("mouseenter",()=>{
+        postButton.classList.add("successHover")
+})
+    }else{
+        
+        postButton.setAttribute("disabled",true)
+        postButton.classList.add("errorHover")
+        postButton.addEventListener("mouseenter",()=>{
+        postButton.classList.remove("successHover")
+})
+    }
+ 
+   
+})
+
+    
+
+
+
+
+
+
+
+
+
+
+postButton.addEventListener("click",()=>{
+    
+    console.log("post button",postText)
+})
+
+// console.log(postButton)

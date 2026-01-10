@@ -1,13 +1,13 @@
 
 
-document.getElementById("login-button").addEventListener("click",()=>{
+document.getElementById("login-button").addEventListener("click", () => {
     console.log("work for click")
     loginAccess()
 
 })
 
-document.addEventListener("keyup",(event)=>{
-    if(event.key === "Enter"){
+document.addEventListener("keyup", (event) => {
+    if (event.key === "Enter") {
         loginAccess()
     }
 
@@ -15,50 +15,67 @@ document.addEventListener("keyup",(event)=>{
 
 
 
-function loginAccess (){
-      const inputEmail = document.getElementById("input-email")
+function loginAccess() {
+    const inputEmail = document.getElementById("input-email")
     const emailValue = inputEmail.value
 
     const inputPassword = document.getElementById("input-password")
     const passwordValue = inputPassword.value
 
-    if(emailValue === "omor@gmail.com" && passwordValue === "123456"){
+
+    const inputName = document.getElementById("user-name")
+    const nameValue = inputName.value
+
+    let nameError = document.getElementById("name-error")
+    let emailError = document.getElementById("email-error")
+    let passwordError = document.getElementById("password-error")
+
+    if (nameValue) {
+        localStorage.setItem("userName", nameValue)
+
+    }
+
+
+
+
+    if (!nameValue) {
+        nameError.innerText = "please provide your name!"
+        return
+    } else {
+        nameError.innerText = ""
+    }
+
+    if (emailValue === "omor@gmail.com" && passwordValue === "123456" || emailValue === "sumon@gmail.com" && passwordValue === "456789") {
+        console.log(emailValue)
+        emailError.innerText = ""
         window.location.href = "comment-page.html"
-    }else{
-        if(emailValue){
-            if(emailValue != "omor@gmail.com"){
-                console.log("email not matched!")
+    } else {
+        if (emailValue) {
+            if (emailValue !== "omor@gmail.com" && emailValue !== "sumon@gmail.com") {
+                console.log(emailValue)
+                emailError.innerText = "email not matched!"
                 return;
+            } else {
+                emailError.innerText = ""
             }
-        }else{
-            console.log("please write your email here!")
+        } else {
+            emailError.innerText = "please write your email here!"
             return;
         }
 
-        if(passwordValue){
-            if(passwordValue != "123456"){
-                console.log("password not matched!")
+        if (passwordValue) {
+            if (passwordValue !== "123456" && passwordValue !== "456789") {
+                passwordError.innerText = "password not matched!"
                 return
             }
-        }else{
-            console.log("enter your password!")
+        } else {
+            passwordError.innerText = "enter your password!"
             return
         }
-         
-    }
-    if(emailValue === "raihan@gmail.com" && passwordValue === "456789"){
-        window.location.href = "comment-page.html"
 
     }
 
-   console.log(emailValue,passwordValue)
+
+
+    console.log(emailValue, passwordValue)
 }
-
-
-
-
-
-
-
-
-

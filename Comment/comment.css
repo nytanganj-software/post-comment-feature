@@ -1,108 +1,230 @@
- *{
-    margin: 0;
-    padding: 0;
+ * {
+     margin: 0;
+     padding: 0;
 
  }
- html,body{
-    height: 100%;
+
+ html,
+ body {
+     height: 100%;
+
  }
 
- #heading-name{
-    color: white;
-    font-size: 50px;
-    margin-bottom: 20px;
+ .dark-mood {
+     background-color: black;
+     color: white;
  }
- .head-container{
 
-     background : linear-gradient(to bottom,aquamarine,purple);
-     
+ #heading-name {
+     color: white;
+     font-size: 50px;
+     margin-bottom: 20px;
+ }
+
+ .head-container {
+
+     background: linear-gradient(to bottom, aquamarine, purple);
+
      width: 500px;
      height: 100%;
      margin: 0 auto;
      overflow-y: hidden;
-     
- }
-h1,h2{
-    text-shadow: 5px 5px 10px black ;
-}
-.head-container{
-    text-align: center;
-    font-size: 40px;
-    
-}
-.head-container input{
-    padding: 10px 40px;
-    width: 50%;
-    font-size: 20px;
-    background-color: transparent;
-    border: none;
-    border-bottom: 3px solid purple;
-    
-}
-.head-container  .user-icon{
-    margin-top: 100px;
-}
-.head-container input::placeholder{
-    color: rgba(255, 255, 255, 0.617);
-    font-size: 20px;
-}
-.head-container input:focus{
-    outline: 0;
-}
-#input-field{
-    padding: 10px 5px;
-    border: 5px solid teal;
-    border-radius: 10px;
-    box-shadow: 5px 5px 10px 5px;
-    width: 300px;
-    font-size: 20px;
 
-}
-#user-name{
-    padding: 10px;
-    width: 62%;
-}
-#input-field:focus{
-    outline: none;
-}
-#login-button{
-    border: none;
-    background: linear-gradient(to left,aquamarine,purple);
-    padding: 10px 30px;
-    color: white;
-    font-size: 20px;
-    border-radius: 5px;
+ }
+
+ h1,
+ h2 {
+     text-shadow: 5px 5px 10px black;
+
+
+ }
+
+
+ .head-container {
+     text-align: center;
+     font-size: 40px;
+
+ }
+
+ .head-container input {
+     padding: 10px 40px;
+     width: 50%;
+     font-size: 20px;
+     background-color: transparent;
+     border: none;
+     border-bottom: 3px solid purple;
+
+ }
+
+ .head-container .user-icon {
+     margin-top: 50px;
+ }
+
+ .head-container input::placeholder {
+     color: rgba(255, 255, 255, 0.617);
+     font-size: 20px;
+ }
+
+ .head-container input:focus {
+     outline: 0;
+ }
+
+ #input-field {
+     padding: 10px 5px;
+     border: 5px solid teal;
+     border-radius: 10px;
+     box-shadow: 5px 5px 10px 5px;
+     width: 300px;
+     font-size: 20px;
+
+ }
+
+ #user-name {
+     padding: 10px;
+
+ }
+
+ .user-name {
+     text-align: center;
+ }
+
+ #input-field:focus {
+     outline: none;
+ }
+
+ #login-button {
+     border: none;
+     background: linear-gradient(to left, aquamarine, purple);
+     padding: 10px 30px;
+     color: white;
+     font-size: 20px;
+     border-radius: 5px;
      box-shadow: 5px 5px 15px 5px black;
      margin-top: 50px;
      transition: .2s;
-}
-#login-button:hover{
-    background-color: rgba(255, 99, 71, 0.828);
-     box-shadow: 5px 5px 15px 5px ;
+ }
+
+ #login-button:hover {
+     background-color: rgba(255, 99, 71, 0.828);
+     box-shadow: 5px 5px 15px 5px;
      cursor: pointer;
-}
-#commets-container{
-    margin-top: 50px;
-}
+ }
+
+ #commets-container {
+     margin-top: 50px;
+ }
 
 
-/* #second-heading{
+ /* #second-heading{
     text-align: center;
     font-size: 60px;
 } */
-.input-fields{
-    position: relative;
-}
-.input-fields .email{
-    position: absolute;
-    top: 20px;
-    /* color:  white; */
-}
-.input-fields .password{
-    position: absolute;
-    top: 70px;
-    /* color:  white; */
-}
+ .input-fields {
+     position: relative;
+ }
 
+ .email-container {
+     margin: 20px 0;
+ }
 
+ .input-fields .email {
+     position: absolute;
+     top: 20px;
+ }
 
+ .input-fields .password {
+     position: absolute;
+     top: 20px;
+ }
+
+ .error {
+     border-radius: 10px;
+     color: black;
+     width: 80%;
+     text-align: center;
+     margin: 0 auto;
+     margin-top: 5px;
+     font-size: 20px;
+ }
+
+ .post {
+     text-align: center;
+ }
+
+ .post input {
+     padding: 20px;
+     width: 50%;
+     border-radius: 20px;
+     border: none;
+     font-size: 20px;
+     background-color: rgba(128, 128, 128, 0.253);
+     cursor: pointer;
+     margin-top: 30px;
+ }
+
+ .popup {
+     text-align: center;
+     position: fixed;
+     inset: 0;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     background-color: rgba(0, 0, 0, 0.393);
+     display: none;
+     /* margin-top: ; */
+ }
+
+ .popup-content {
+     margin-top: 50px;
+     background-color: white;
+     padding: 20px;
+     width: 50%;
+     border-radius: 20px;
+     /* box-shadow: 5px 5px 25px 10px; */
+ }
+
+ .close {
+     text-align: right;
+     padding-bottom: 20px;
+
+ }
+
+ .close span:hover{
+    background-color: rgba(0, 0, 0, 0.518);
+ }
+
+ .close span {
+     background-color: rgba(128, 128, 128, 0.728);
+     padding: 10px;
+     border-radius: 50%;
+     cursor: pointer;
+ }
+
+ .post-text{
+    padding: 20px;
+    font-size: 16px;
+    border: 2px solid rgba(128, 128, 128, 0.295);
+    border-radius: 10px;
+ }
+
+ .post-button{
+    background-color: gray;
+    margin: 20px 0;
+    border-radius: 10px;
+    font-size: 20px;
+    border: none;
+    padding: 10px 20px;
+    transition: .3s ease-in-out;
+ }
+
+ .successHover{
+    background-color: rgba(0, 0, 0, 0.559);
+    color: white;
+    box-shadow: 5px 5px 20px 5px black;
+    cursor: pointer;
+     
+ }
+
+ .errorHover{
+    cursor: not-allowed;
+ }
